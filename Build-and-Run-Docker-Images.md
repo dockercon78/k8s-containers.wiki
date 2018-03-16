@@ -53,7 +53,7 @@ Step 8
 
    To run a new command in the running container see the following command
 
-Ex : $docker exec -ti <DockerContainerName>
+Ex : $docker exec -ti <DockerContainerName> sh
    
  
  
