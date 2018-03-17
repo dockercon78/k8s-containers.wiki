@@ -1,4 +1,4 @@
-# Note: Docker software should be up and running on your machine.[Docker installation](https://www.docker.com/community-edition#/download)
+Note: Docker software should be up and running on your machine.[Docker installation](https://www.docker.com/community-edition#/download)
 
 Step 1: Create a folder(directory) on your machine to create and save Docker file (Either by GUI or Terminal )
         mkdir Redis
