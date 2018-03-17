@@ -6,7 +6,6 @@ Step 1: Create a folder(directory) on your machine to create and save Docker fil
 Step 2: Create a Docker file(flat file without no extension) in the folder created in the above step.
         https://github.com/dockercon78/k8s-containers/blob/master/Dockerfile
         Filename should be "Dockerfile"
-  
 Step 3: Now create the Docker Image for the docker file by using the command Docker build
         docker build -t <DockerImageName> . 
         To view the docker image that is created use the following command
@@ -16,10 +15,8 @@ Step 3: Now create the Docker Image for the docker file by using the command Doc
 Step 4: Now create a Container by running the built image in step 4.
         To create a container use the following command
         docker run --name <DockerContainerName> -t <DockerImageName> 
-
 Step 5: To view the docker container created use the command below command.
         docker ps
-
 Step 6: To acess the running container execute the following command
         docker exec -ti <DockerContainerName> sh
         or
