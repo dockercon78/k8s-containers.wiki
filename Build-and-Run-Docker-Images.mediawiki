@@ -3,7 +3,7 @@ Note: Docker software should be up and running on your machine.[Docker installat
 Step 1: Create a folder(directory) on your machine to create and save Docker file (Either by GUI or Terminal )
         mkdir Redis
         ls
-Step 2: Create a Docker file(flat file without no extension) in the folder created in the above step.
+Step 2: Create a Docker file(flat file without any extension) in the folder created in the above step.
         https://github.com/dockercon78/k8s-containers/blob/master/Dockerfile
         Filename should be "Dockerfile"
 Step 3: Now create the Docker Image for the docker file by using the command Docker build
