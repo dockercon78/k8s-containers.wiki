@@ -20,19 +20,11 @@ Step 5: To view the docker container created use the command below command.
 Step 6: To acess the running container execute the following command
         docker exec -ti <DockerContainerName> sh
         or
-        docker exec -ti <DockerContainerName> sh 
+        docker exec -ti <DockerContainerName> bash 
         In the container, issue redis-cli command
         root@222aec767ca7:/# redis-cli
         127.0.0.1:6379> keys *
         (empty list or set)
-
-   
- 
- 
-  
- 
-
-
 
  
 
